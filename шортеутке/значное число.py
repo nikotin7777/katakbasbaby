@@ -1,0 +1,5 @@
+chislo=input()
+chislo=chislo.replace(" ","")
+chislo=int(chislo)
+chislo=str(chislo)
+print (len(chislo),"-значное число")

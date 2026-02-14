@@ -1,0 +1,54 @@
+{
+ "users": [
+  {
+   "username": "Nikita",
+   "password": "6969",
+   "balance": 0
+  },
+  {
+   "username": "nikotin",
+   "password": "4252",
+   "balance": 0
+  },
+  {
+   "username": "alex_2024",
+   "password": "qwerty123",
+   "balance": 0
+  },
+  {
+   "username": "maria_sky",
+   "password": "sunshine",
+   "balance": 0
+  },
+  {
+   "username": "max_power",
+   "password": "123456",
+   "balance": 0
+  },
+  {
+   "username": "sophie_l",
+   "password": "p@ssw0rd",
+   "balance": 0
+  },
+  {
+   "username": "dmitry_88",
+   "password": "football",
+   "balance": 0
+  },
+  {
+   "username": "anna_cool",
+   "password": "anna1234",
+   "balance": 0
+  },
+  {
+   "username": "vovan",
+   "password": "zxcvbn",
+   "balance": 0
+  },
+  {
+   "username": "kira_light",
+   "password": "mypass",
+   "balance": 0
+  }
+ ]
+}
